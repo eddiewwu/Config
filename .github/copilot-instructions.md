@@ -4,7 +4,7 @@ This repo is Ed's personal config backup: skills, agent instructions, and tool c
 
 ## Canonical sources
 
-- **Global agent rules:** `agents/AGENTS.md` is the canonical copy. Follow it in this repo and everywhere else.
+- **Global agent rules:** the global agent instructions section of `AGENTS.md` (repo root) is the canonical copy. Follow it in this repo and everywhere else.
 - **Skills:** `skills/` holds one folder per skill, each with a `SKILL.md` in the standard Agent Skills format (YAML frontmatter: `name`, `description`). The same folders load in every agent - Claude Code from `~/.claude/skills/`, Copilot CLI from `~/.copilot/skills/`, and equivalents for other tools.
 - **Repo guidelines:** `.claude.md` at the repo root holds the working rules for this repo (structure, sync rule, coding rules). Despite the name it applies to every agent, not just Claude.
 
