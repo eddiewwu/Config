@@ -14,3 +14,19 @@
 - Never repeat or duplicate information within or across files or sections. State each fact once, in its canonical place, condensed to one line where possible; cross-reference instead of restating it. When editing, collapse any duplicates you find.
 - Archive only what the owner explicitly names for archiving. Never archive a file or record on your own judgment.
 - Record rules and outcomes only. State the rule and whether its target was met; never record the reasoning behind a decision or why a target was hit.
+
+# Project notes for this repo
+
+Deliberate decisions in this repo - do NOT silently revert them:
+
+- This repo holds skills, agent instructions, and tool configs only. Personal memory about Ed is maintained separately and never belongs here; do not copy memory files into this repo.
+- The global agent instructions above are the synced copy of the canonical file at `~/.config/AGENTS.md`. Claude Code reads the canonical file through the import in `claude/CLAUDE.md` - do not duplicate the instructions into other files.
+- `Ctrl+Space` is the leader/prefix key across WezTerm, tmux, and Herdr. Do not change it back to `ctrl+b`.
+- The theme is Catppuccin Mocha across WezTerm and Neovim. Do not restyle one without the other.
+
+## Maintaining this file
+
+Keep this file for knowledge useful to almost every future agent session in this project.
+Do not repeat what the codebase already shows; point to the authoritative file or command instead.
+Prefer rewriting or pruning existing entries over appending new ones.
+When updating this file, preserve this bar for all agents and keep entries concise.
